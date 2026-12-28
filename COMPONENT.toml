@@ -1,0 +1,12 @@
+[component]
+name = "SigmaOS-rtcwake"
+description = "rtcwake(8)-compatible RTC alarm wake-from-suspend tool (util-linux port)"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+
+[contract]
+provides = ["sigmaos-rtcwake"]
+depends_on = []
+
+[maturity]
+status = "implemented"
