@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-rtcwake
+# SigmaOS-rtcwake
 
 `rtcwake(8)`-compatible RTC alarm wake-from-suspend tool — a faithful Rust
 port of util-linux 2.41.3 `sys-utils/rtcwake.c`.
