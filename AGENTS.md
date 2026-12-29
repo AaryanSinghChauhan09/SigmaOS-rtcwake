@@ -1,4 +1,4 @@
-# AGENTS.md — rtcwake
+# AGENTS.md — SigmaOS-rtcwake
 
 ## Build & Test
 
