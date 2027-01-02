@@ -1,6 +1,7 @@
 ## SigmaOS-rtcwake
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-rtcwake — Development Plan
 - [rtcwake_Wiki](rtcwake_Wiki.md) — SigmaOS-rtcwake Component Wiki
 
 ## Fleet
